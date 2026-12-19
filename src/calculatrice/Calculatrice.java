@@ -1,10 +1,21 @@
 package calculatrice;
 
+import java.util.Scanner;
+
 public class Calculatrice {
 
     public static void main(String[] args) {
 
+        Scanner sc = new Scanner(System.in);
+
         System.out.println("Bienvenue dans la calculatrice");
 
+        System.out.print("Entrez le premier nombre : ");
+        double a = sc.nextDouble();
+
+        System.out.print("Entrez le deuxieme nombre : ");
+        double b = sc.nextDouble();
+
+        System.out.println("Nombres saisis : " + a + " et " + b);
     }
 }
