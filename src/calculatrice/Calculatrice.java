@@ -21,5 +21,13 @@ public class Calculatrice {
         System.out.println("Multiplication : " + (a * b));
         System.out.println("Division : " + (a / b));
         System.out.println("Nombres saisis : " + a + " et " + b);
+        
+        if (b != 0) {
+        System.out.println("Division : " + (a / b));
+        } else {
+        System.out.println("Erreur : division par zero impossible");
+        }
+
+        sc.close();
     }
 }
