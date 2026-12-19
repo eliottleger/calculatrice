@@ -15,7 +15,9 @@ public class Calculatrice {
 
         System.out.print("Entrez le deuxieme nombre : ");
         double b = sc.nextDouble();
-
+        
+        System.out.println("Addition : " + (a + b));
+        System.out.println("Soustraction : " + (a - b));
         System.out.println("Nombres saisis : " + a + " et " + b);
     }
 }
